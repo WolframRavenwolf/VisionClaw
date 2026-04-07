@@ -31,12 +31,12 @@ class OpenClawBridge {
         _lastToolCallStatus.value = status
     }
 
-    private val client = OkHttpClient.Builder()
+    private val client = UnsafeOkHttpClient.builder()
         .readTimeout(120, TimeUnit.SECONDS)
         .connectTimeout(10, TimeUnit.SECONDS)
         .build()
 
-    private val pingClient = OkHttpClient.Builder()
+    private val pingClient = UnsafeOkHttpClient.builder()
         .readTimeout(5, TimeUnit.SECONDS)
         .connectTimeout(5, TimeUnit.SECONDS)
         .build()

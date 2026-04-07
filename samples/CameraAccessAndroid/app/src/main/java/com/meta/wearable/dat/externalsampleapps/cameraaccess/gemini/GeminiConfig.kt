@@ -42,7 +42,7 @@ object GeminiConfig {
         get() = apiKey != "YOUR_GEMINI_API_KEY" && apiKey.isNotEmpty()
 
     val isOpenClawConfigured: Boolean
-        get() = openClawGatewayToken != "YOUR_OPENCLAW_GATEWAY_TOKEN"
+        get() = openClawGatewayToken.isNotEmpty()
                 && openClawGatewayToken.isNotEmpty()
-                && openClawHost != "http://YOUR_MAC_HOSTNAME.local"
+                && openClawHost.isNotEmpty()
 }
